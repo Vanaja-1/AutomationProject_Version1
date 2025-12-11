@@ -17,6 +17,8 @@ import pageobjects.MyAccountPage;
  * 4) Verify login by checking the presence of the 'My Account' page
  */
 
+//modified
+
 public class TC2Login extends BaseClass{
 	
 	//1) Navigate to the application URL
